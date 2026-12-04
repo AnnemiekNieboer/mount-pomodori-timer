@@ -4,6 +4,10 @@ A little desk companion that runs a Pomodoro-style focus timer on a round AMOLED
 
 Made during a hackathon at NRC, where I work, in March 2026. It was my first Arduino project and also the first time I used Claude. I used Claude's learning mode on purpose: instead of writing the code for me, it explained concepts and asked me questions, so I wrote and built everything myself while learning along the way.
 
+# Demo video
+
+https://github.com/user-attachments/assets/1f7baa15-627d-4058-a4da-6634445d0a2d
+
 ## How it works
 
 The sketch is a small state machine:
